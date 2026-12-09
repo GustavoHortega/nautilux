@@ -26,6 +26,6 @@ app.use(limiter);
 const appRouter = require('./routes');
 
 //routes
-app.use('/', appRouter);
+app.use('/api', appRouter);
 
 module.exports = app;

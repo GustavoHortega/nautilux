@@ -5,9 +5,6 @@ require('dotenv').config({ quiet: true });
 // Imports
 const { connectDb } = require('./models');
 const { logger } = require('./utils');
-const { startScheduler } = require('./workers/scheduler');
-const { syncNotifications } = require('./workers/notification');
-const { syncVulnerabilities } = require('./workers/vulnerability');
 
 const app = require('./app');
 
@@ -24,13 +21,6 @@ const startServer = async () => {
 		app.listen(port, () => {
 			logger.info(`Server listening on port ${port}`);
 		});
-
-		// Start scheduler
-		startScheduler();
-
-		// Start services
-		await syncVulnerabilities();
-		await syncNotifications();
 
 	} catch (error) {
 		logger.error(`Application startup error: ${error.message}`);

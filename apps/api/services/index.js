@@ -6,10 +6,5 @@ module.exports ={
 	deleteTechnology: require('./user').deleteTechnology,
 	checkServiceStatus: require('./status').checkServiceStatus,
 	checkVulnerability: require('./vulnerability').checkVulnerability,
-	createVulnerability: require('./vulnerability').createVulnerability,
-	matchUserVulnerabilities: require('./vulnerabilityMatcher').isVersionAffected,
-	isVersionAffected: require('./vulnerabilityMatcher').isVersionAffected,
-	findPendingNotifications: require('./notificationMatcher').findPendingNotifications,
-	sendPendingNotifications:require('./notificationSender').sendPendingNotifications,
 	
 };
