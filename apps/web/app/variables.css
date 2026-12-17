@@ -1,0 +1,39 @@
+:root {
+	/* Brand colors */
+	--color-midnight: #010925;
+	--color-ocean: #04214E;
+	--color-blue: #033E81;
+	--color-sea: #0564BB;
+	--color-electric: #0496F7;
+	--color-cyan: #03CBFC;
+
+	/* Neutral colors */
+	--color-white: #F9FAFD;
+	--color-ice: #D2E9FB;
+	--color-gray: #8A9BB5;
+
+	/* Accent colors */
+	--color-gold: #F4BD12;
+	--color-bronze: #A77428;
+
+	/* Backgrounds */
+	--background-primary: var(--color-midnight);
+	--background-secondary: var(--color-ocean);
+	--background-card: var(--color-ocean);
+
+	/* Typography */
+	--font-primary: Arial, Helvetica, sans-serif;
+
+	/* Layout */
+	--container-width: 1200px;
+	--navbar-height: 76px;
+
+	/* Borders */
+	--border-color: rgba(210, 233, 251, 0.12);
+	--border-radius-sm: 6px;
+	--border-radius-md: 12px;
+	--border-radius-lg: 20px;
+
+	/* Effects */
+	--transition-default: 0.2s ease-in-out;
+}
