@@ -1,0 +1,29 @@
+.btn-link {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 12px 24px;
+	border-radius: 35px;
+	text-decoration: none;
+	transition: 0.3s ease;
+}
+
+.btn-link-primary {
+	background-color: var(--color-electric);
+	color: white;
+	border: 1px solid transparent;
+}
+
+.btn-link-primary:hover {
+	background-color: var(--color-blue);
+	border: 1px solid var(--color-electric);
+}
+
+.btn-link-secondary {
+	border: 1px solid var(--color-electric);
+	color: white;
+}
+
+.btn-link-secondary:hover {
+	border: 1px solid var(--color-sea);
+}
