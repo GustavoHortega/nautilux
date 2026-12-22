@@ -1,5 +1,4 @@
 import ButtonLink from "./components/button-link/Button-link";
-import Button from "./components/button-link/Button-link";
 import Navbar from "./components/navbar/Navbar";
 
 import "./home.css";
